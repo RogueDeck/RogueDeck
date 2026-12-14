@@ -10,7 +10,7 @@ Na área de [Releases](https://github.com/RogueDeck/releases/releases), abra a v
 | --- | --- | --- |
 | Windows x64 (Intel/AMD) | 1.0.11 | Não |
 | Apple Silicon, macOS 26 ou superior | 2.0.0 | Sim |
-| Apple Silicon, macOS 14.4 a 15 | 1.0.11 · pacote em preparação | Não |
+| Apple Silicon, macOS 14.4 a 15 | 1.0.11 | Não |
 | Raspberry Pi 4, Pi OS Desktop ARM64, Bookworm ou Trixie | 2.0.2 | Sim |
 | Ubuntu Desktop 24.04 x64 | 2.0.2 | Sim |
 | Android 10 ou superior, ARM64 | 2.0.48 | Sim |
