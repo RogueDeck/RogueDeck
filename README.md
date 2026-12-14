@@ -13,7 +13,7 @@ Na área de [Releases](https://github.com/RogueDeck/releases/releases), abra a v
 | Apple Silicon, macOS 14.4 a 15 | 1.0.11 · pacote em preparação | Não |
 | Raspberry Pi 4, Pi OS Desktop ARM64, Bookworm ou Trixie | 2.0.2 | Sim |
 | Ubuntu Desktop 24.04 x64 | 2.0.2 | Sim |
-| Android 10 ou superior, ARM64 | 2.0.48 · pacote em preparação | Sim |
+| Android 10 ou superior, ARM64 | 2.0.48 | Sim |
 
 - **Windows:** extraia o ZIP inteiro e abra **RogueDeck.exe**. Deixe o executável junto aos demais arquivos da pasta.
 - **Mac:** descompacte o ZIP no Finder e arraste RogueDeck para **Aplicativos**. Se a FLX4 não for detectada, confira **44.100 Hz / 4 canais** em **Configuração de Áudio e MIDI**.
