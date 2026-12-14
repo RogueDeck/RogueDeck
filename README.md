@@ -34,4 +34,4 @@ Nas versões com o recurso ativado, carregue uma faixa, deixe **M. TEMPO** ligad
 
 Compare o SHA-256 com o arquivo `SHA256SUMS.txt` da release. Se não coincidir, não instale.
 
-[Avisos de terceiros](THIRD-PARTY-NOTICES.md)
+
