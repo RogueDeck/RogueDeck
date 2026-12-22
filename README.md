@@ -2,12 +2,14 @@
 
 RogueDeck é um aplicativo para tocar sets de DJ com a DDJ-FLX4 e um pendrive exportado pelo rekordbox. Navegue pelas playlists, carregue faixas em dois decks, use hot cues, loops e efeitos, prepare a próxima faixa no fone e grave o set em WAV.
 
-## Baixar e instalarNa área de [Releases](https://github.com/RogueDeck/RogueDeck/releases), abra a versão do seu sistema e baixe o instalador na seção **Assets**. Os arquivos automáticos **Source code** do GitHub não são instaladores.
+## Baixar e instalar
+
+Na área de [Releases](https://github.com/RogueDeck/RogueDeck/releases), abra a versão do seu sistema e baixe o instalador na seção **Assets**. Os arquivos automáticos **Source code** do GitHub não são instaladores.
 
 | Plataforma | Versão | Stems |
 | --- | --- | --- |
 | Windows x64 (Intel/AMD) | 1.0.11 | Não |
-| Apple Silicon, macOS 26 ou superior | 2.0.0 | Sim |
+| Apple Silicon, macOS 26 ou superior | [2.0.3](https://github.com/RogueDeck/RogueDeck/releases/tag/v2.0.3-macos) | Sim |
 | Apple Silicon, macOS 14.4 a 15 | 1.0.11 | Não |
 | Raspberry Pi 4, Pi OS Desktop ARM64, Bookworm ou Trixie | 2.0.2 | Sim |
 | Ubuntu Desktop 24.04 x64 | 2.0.2 | Sim |
